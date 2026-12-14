@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=140&section=header&text=Soumyajit%20Ghosh&fontSize=42&fontColor=ffffff&fontAlignY=45" width="100%" alt="Header" />
 
 <a href="https://github.com/somuai">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=AI+Systems+%26+Distributed+Infrastructure;Core+Contributor+to+Tier-1+Open+Source;Autonomous+Agents+%26+Model+Optimization;Machine+Learning+Tooling+%26+Security" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=AI+Systems+%26+Distributed+Infrastructure;Open+Source+Contributor;Autonomous+Agents+%26+Model+Optimization;Machine+Learning+Tooling+%26+Security" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -14,6 +14,20 @@
 </p>
 
 </div>
+
+---
+
+### Start here
+
+I’m a final-year computer science student at KIIT, graduating in May 2027. My work focuses on evaluating AI agents and making real workflows hold up when something goes wrong.
+
+| Project | What to look at |
+| --- | --- |
+| [ForgeBench](https://github.com/somuai/ForgeBench#results-and-evidence) | I co-built a reproducible coding-agent benchmark for five tasks on a pinned version of Click. One plausible patch passed the feature test but broke 463 regression checks and scored zero. The release includes test packages and replay instructions. |
+| [Shasthi](https://github.com/somuai/Saasthi#platform-demonstration) | I built the app for ASHA health workers through Enactus KIIT. It keeps household survey information available for the next visit. The repository includes a walkthrough and release notes. |
+| [Prava-Restock](https://github.com/somuai/Prava-Restock) | In a mock checkout test, 16 requests across eight worker threads reused one idempotency key and created one order. Payments in the demo are sandbox-only. |
+
+**Merged upstream:** [Hugging Face smolagents #3217](https://github.com/huggingface/smolagents/pull/3217) and [Google ADK Go #1493](https://github.com/google/adk-go/pull/1493).
 
 ---
 
