@@ -205,18 +205,19 @@ I’m a final-year computer science student at KIIT, graduating in May 2027. My 
 
 | Repository | Contribution Highlight | Pull Request | Merged Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **rohitg00/awesome-claude-code-toolkit** | Add krittika | [#1060](https://github.com/rohitg00/awesome-claude-code-toolkit/pull/1060) | `2026-12-20` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 | **google/adk-go** | fix(openaimodel): enforce strict schema on nullable object types | [#2977](https://github.com/google/adk-go/pull/2977) | `2026-12-16` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 | **agno-agi/agno** | fix: chunking advance start to end when overlap meets word-boundary retreat | [#12023](https://github.com/agno-agi/agno/pull/12023) | `2026-12-03` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 | **huggingface/smolagents** | fix(models): guard against None usage in non-streaming model generate | [#3217](https://github.com/huggingface/smolagents/pull/3217) | `2026-11-24` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 | **open-telemetry/opentelemetry-python** | fix(sdk): catch and log unhandled exceptions in MultiSpanProcessor | [#5626](https://github.com/open-telemetry/opentelemetry-python/pull/5626) | `2026-11-19` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
-| **open-telemetry/opentelemetry-python-genai** | [google-genai, util-genai] Decouple event emission and set event severity to DEBUG (#619) | [#836](https://github.com/open-telemetry/opentelemetry-python-genai/pull/836) | `2026-10-29` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 
 <details>
-<summary><b>Show More Merged Contributions (Expand 23 Additional Merged PRs)</b></summary>
+<summary><b>Show More Merged Contributions (Expand 24 Additional Merged PRs)</b></summary>
 <br />
 
 | Repository | Contribution Highlight | Pull Request | Merged Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **open-telemetry/opentelemetry-python-genai** | [google-genai, util-genai] Decouple event emission and set event severity to DEBUG (#619) | [#836](https://github.com/open-telemetry/opentelemetry-python-genai/pull/836) | `2026-10-29` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 | **open-telemetry/opentelemetry-python-genai** | fix(qwen-agent): accept tuple inputs for messages and content | [#913](https://github.com/open-telemetry/opentelemetry-python-genai/pull/913) | `2026-10-22` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 | **kestra-io/blueprints** | feat(blueprints): add continuous GenAI evaluation and hallucination regression gate with DeepEval | [#1299](https://github.com/kestra-io/blueprints/pull/1299) | `2026-10-14` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 | **google/adk-go** | chore(lint): add misspell linter and perform US spelling sweep | [#1465](https://github.com/google/adk-go/pull/1465) | `2026-10-09` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
