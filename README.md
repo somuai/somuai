@@ -27,6 +27,9 @@ I’m a final-year computer science student at KIIT, graduating in May 2027. My 
 | [Shasthi](https://github.com/somuai/Saasthi#platform-demonstration) | I built the app for ASHA health workers through Enactus KIIT. It keeps household survey information available for the next visit. The repository includes a walkthrough and release notes. |
 | [Prava-Restock](https://github.com/somuai/Prava-Restock) | In a mock checkout test, 16 requests across eight worker threads reused one idempotency key and created one order. Payments in the demo are sandbox-only. |
 
+
+**Interactive Architecture Archive:** [Browse all 30 merged PR postmortems & before/after diagrams](https://somuai.github.io/somuai/) ([source HTML](docs/merged-prs.html)).
+
 **Merged upstream:** [OpenTelemetry Python GenAI #1244](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1244), [Google ADK Go #2977](https://github.com/google/adk-go/pull/2977), [Agno #12023](https://github.com/agno-agi/agno/pull/12023), [Hugging Face smolagents #3217](https://github.com/huggingface/smolagents/pull/3217), [OpenTelemetry Python #5626](https://github.com/open-telemetry/opentelemetry-python/pull/5626), and [Google ADK Go #1493](https://github.com/google/adk-go/pull/1493).
 
 ---
